@@ -17,7 +17,7 @@ int main() {
     //convert(???)
 
     //課題4
-    //???
+    drawTree(10);
 
     return 0;
 }
