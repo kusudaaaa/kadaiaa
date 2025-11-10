@@ -13,6 +13,7 @@ int main() {
 
     //課題3
     convert(2020);
+    convert("S",10);
     //convert(???)
 
     //課題4
